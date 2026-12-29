@@ -5,6 +5,7 @@
 SQL Studio 是一个 Windows 桌面工具，专门用来处理超大的 MySQL dump 和 `.sql` 脚本——5 GB、20 GB、60 GB，生产库导出来多大都行。它采用流式扫描，不会把整文件读进内存，所以打开 10 GB 的文件是等几秒，而不是等它内存溢出。全程不导入数据库，数据不出你的电脑。
 
 - 官网：<https://sql.stormyz.cn>
+- GitHub 发布页：<https://github.com/firstleave/sqlstudio/releases>
 - 下载：[最新版本](../../releases/latest) · [官网镜像](https://sql.stormyz.cn/download/SQLStudio-1.7.29.exe)
 - English: [README.md](README.md)
 
@@ -23,7 +24,7 @@ SQL Studio 是一个 Windows 桌面工具，专门用来处理超大的 MySQL du
 | 平台 | Windows 10（1809 及以上）/ Windows 11，64 位 |
 | 依赖 | Microsoft Edge WebView2 运行时（Win11 与绝大多数 Win10 已自带） |
 
-从 [Releases](../../releases/latest) 或官网下载 `.exe`。无安装程序、无后台服务、试用不需要注册账号。
+从 [Releases](https://github.com/firstleave/sqlstudio/releases) 或官网下载 `.exe`。无安装程序、无后台服务、试用不需要注册账号。
 
 ## 首次运行：系统会警告
 
