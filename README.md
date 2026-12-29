@@ -1,3 +1,9 @@
+- Website: https://sql.stormyz.cn
+- GitHub releases: https://github.com/firstleave/sqlstudio/releases
+- Direct download: latest release · official mirror
+- 中文说明: README.zh-CN.md
+
+
 # SQL Studio
 
 **Open multi-GB SQL dumps without freezing your machine.**
