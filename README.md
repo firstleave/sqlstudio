@@ -6,7 +6,7 @@ SQL Studio is a Windows desktop tool for working with very large MySQL dumps and
 
 - Website: <https://sql.stormyz.cn>
 - GitHub releases: <https://github.com/firstleave/sqlstudio/releases>
-- Direct download: [latest release](../../releases/latest) · [official mirror](https://sql.stormyz.cn/download/SQLStudio-1.7.29.exe)
+- Direct download: [latest release](../../releases/latest) · [official mirror](https://sql.stormyz.cn/download/SQLStudio-1.7.30.exe)
 - 中文说明: [README.zh-CN.md](README.zh-CN.md)
 
 > This repository is the **download mirror and release notes** for SQL Studio. The application itself is distributed as a signed-free single `.exe`; source code is not hosted here.
@@ -18,7 +18,7 @@ SQL Studio is a Windows desktop tool for working with very large MySQL dumps and
 | | |
 |---|---|
 | Current version | **1.7.29** |
-| File | `SQLStudio-1.7.29.exe` |
+| File | `SQLStudio-1.7.30.exe` |
 | Size | 37,924,864 bytes (36.2 MB) |
 | SHA-256 | `0699c08d182bde34e25302b2d716b6c0465ea96a8414e007a7063b44f23f14f9` |
 | Platform | Windows 10 (1809 or later) / Windows 11, x64 |
@@ -47,11 +47,11 @@ Some Defender installs flag the file on first download. Two steps to recover:
 Every release publishes its SHA-256 above and in the release notes. After downloading, compare:
 
 ```powershell
-Get-FileHash .\SQLStudio-1.7.29.exe -Algorithm SHA256
+Get-FileHash .\SQLStudio-1.7.30.exe -Algorithm SHA256
 ```
 
 ```bat
-certutil -hashfile SQLStudio-1.7.29.exe SHA256
+certutil -hashfile SQLStudio-1.7.30.exe SHA256
 ```
 
 The output must match the published value exactly. If it does not, delete the file and download again from this repository or the official site.
