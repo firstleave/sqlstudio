@@ -1,4 +1,3 @@
-
 # SQL Studio
 
 **Open multi-GB SQL dumps without freezing your machine.**
@@ -6,7 +5,8 @@
 SQL Studio is a Windows desktop tool for working with very large MySQL dumps and `.sql` scripts — 5 GB, 20 GB, 60 GB, whatever your production copy turned into. It streams the file instead of loading it into memory, so opening a 10 GB dump takes seconds, not an out-of-memory crash. Nothing is imported into a database server, and your data never leaves your PC.
 
 - Website: <https://sql.stormyz.cn>
-- Download: [latest release](../../releases/latest) · [official mirror](https://sql.stormyz.cn/download/SQLStudio-1.7.29.exe)
+- GitHub releases: <https://github.com/firstleave/sqlstudio/releases>
+- Direct download: [latest release](../../releases/latest) · [official mirror](https://sql.stormyz.cn/download/SQLStudio-1.7.29.exe)
 - 中文说明: [README.zh-CN.md](README.zh-CN.md)
 
 > This repository is the **download mirror and release notes** for SQL Studio. The application itself is distributed as a signed-free single `.exe`; source code is not hosted here.
@@ -24,7 +24,7 @@ SQL Studio is a Windows desktop tool for working with very large MySQL dumps and
 | Platform | Windows 10 (1809 or later) / Windows 11, x64 |
 | Requirements | Microsoft Edge WebView2 Runtime (preinstalled on Windows 11 and almost all Windows 10 systems) |
 
-Grab the `.exe` from [Releases](../../releases/latest) or from the official site. No installer, no background services, no account required to try it.
+Grab the `.exe` from [Releases](https://github.com/firstleave/sqlstudio/releases) or from the official site. No installer, no background services, no account required to try it.
 
 ## First run: Windows will warn you
 
