@@ -8,7 +8,7 @@ SQL Studio is a Windows desktop tool for working with very large MySQL dumps and
 - GitHub releases: <https://github.com/firstleave/sqlstudio/releases>
 - Direct download: [latest release](../../releases/latest) · [official mirror](https://sql.stormyz.cn/download/SQLStudio-1.7.31.exe)
 - 中文说明: [README.zh-CN.md](README.zh-CN.md)
-- **Demo video (20 s): [15 GB dump, from opening it to browsing it](../../releases/download/v1.7.30/sqlstudio-demo.mp4)** · or watch on the [website](https://sql.stormyz.cn/#demo)
+- **Demo video (2:38, English narration with EN/CN subtitles): [a 15 GB dump nobody can open → index, search by value, replace preview, masking, 0 ms reopen](../../releases/download/v1.7.31/SQLStudio-demo-EN.mp4)** · or watch on the [website](https://sql.stormyz.cn/#demo)
 
 [![Watch the 2:38 demo: a 15 GB dump nobody can open](../../docs/demo-poster.jpg)](https://sql.stormyz.cn/#demo)
 
