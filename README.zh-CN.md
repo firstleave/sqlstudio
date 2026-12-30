@@ -8,9 +8,9 @@ SQL Studio 是一个 Windows 桌面工具，专门用来处理超大的 MySQL du
 - GitHub 发布页：<https://github.com/firstleave/sqlstudio/releases>
 - 下载：[最新版本](../../releases/latest) · [官网镜像](https://sql.stormyz.cn/download/SQLStudio-1.7.29.exe)
 - English: [README.md](README.md)
-- **演示视频（20 秒）：[15 GB dump 从打开到能查](../../releases/download/v1.7.30/sqlstudio-demo.mp4)** · 也可以直接看[官网首页](https://sql.stormyz.cn/#demo)
+- **演示视频（2 分 38 秒，英文解说 + 中英双语字幕）：[从一个没人打得开的 15 GB dump 讲到秒开](../../releases/download/v1.7.31/SQLStudio-demo-EN.mp4)** · 也可以直接看[官网首页](https://sql.stormyz.cn/#demo)
 
-[![20 秒演示：15 GB dump 从打开到能查](../../docs/demo.gif)](https://sql.stormyz.cn/#demo)
+[![观看 2 分 38 秒演示：一个没人打得开的 15 GB dump](../../docs/demo-poster.jpg)](https://sql.stormyz.cn/#demo)
 
 > 本仓库是 SQL Studio 的**下载镜像与版本说明**。程序以单个 `.exe` 发布；源码不在本仓库托管。
 
