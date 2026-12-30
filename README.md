@@ -1,6 +1,6 @@
 # SQL Studio
 
-**Open multi-GB SQL dumps without freezing your machine.**
+**A `.sql` file too large to open? Open multi-GB SQL dumps without freezing your machine.**
 
 SQL Studio is a Windows desktop tool for working with very large MySQL dumps and `.sql` scripts — 5 GB, 20 GB, 60 GB, whatever your production copy turned into. It streams the file instead of loading it into memory, so opening a 10 GB dump takes seconds, not an out-of-memory crash. Nothing is imported into a database server, and your data never leaves your PC.
 
